@@ -145,8 +145,8 @@ export default function Contact() {
                     </div>
                     <div className="contact-item-details">
                       <span className="contact-item-label">LinkedIn Profile</span>
-                      <a href="https://www.linkedin.com/in/nandita-ghosh-828a96327/" target="_blank" rel="noopener noreferrer" className="contact-item-value">
-                        linkedin.com/in/nandita-ghosh
+                      <a href="https://www.linkedin.com/in/nanditaghosh29/" target="_blank" rel="noopener noreferrer" className="contact-item-value">
+                        linkedin.com/in/nanditaghosh29
                       </a>
                     </div>
                   </div>
@@ -154,12 +154,12 @@ export default function Contact() {
                     <button
                       type="button"
                       className="contact-item-action copy-trigger"
-                      onClick={() => copyToClipboard("https://www.linkedin.com/in/nandita-ghosh-828a96327/", "linkedin")}
+                      onClick={() => copyToClipboard("https://www.linkedin.com/in/nanditaghosh29/", "linkedin")}
                     >
                       {copiedKey === "linkedin" ? "Copied!" : "Copy"}
                     </button>
                     <a
-                      href="https://www.linkedin.com/in/nandita-ghosh-828a96327/"
+                      href="https://www.linkedin.com/in/nanditaghosh29/"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="contact-item-action"

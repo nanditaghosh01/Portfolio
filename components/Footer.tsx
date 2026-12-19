@@ -42,7 +42,7 @@ export default function Footer() {
             </a>
 
             <a
-              href="https://www.linkedin.com/in/nandita-ghosh-828a96327/"
+              href="https://www.linkedin.com/in/nanditaghosh29/"
               target="_blank"
               rel="noopener noreferrer"
               className="social-circle-link"
